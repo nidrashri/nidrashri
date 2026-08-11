@@ -18,10 +18,10 @@
 <a href="mailto:nidrashri.22@gmail.com">
   <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/nidrashri-v-2763663a7/">
   <img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://github.com/">
+<a href="https://github.com/nidrashri">
   <img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
@@ -377,12 +377,12 @@ open_to:
 <img src="https://img.shields.io/badge/Gmail-nidrashri.22%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/nidrashri-v-2763663a7/">
+<img src="https://img.shields.io/badge/LinkedIn-nidrashri-v-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/GitHub-Connect-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://github.com/nidrashri">
+<img src="https://img.shields.io/badge/GitHub-nidrashri-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
