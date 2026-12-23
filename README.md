@@ -36,12 +36,12 @@ I am a Computer Science and Engineering student working towards a career as an A
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=default" width="90%" alt="Contribution graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NIDRASHRI V&theme=default" width="90%" alt="Contribution graph"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=default" height="160" alt="Contribution streak"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=default" height="160" alt="Languages by repository"/>
+  <img src="https://streak-stats.demolab.com?user=NIDRASHRI V&theme=default" height="160" alt="Contribution streak"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NIDRASHRI V&theme=default" height="160" alt="Languages by repository"/>
 </p>
 
 ---
